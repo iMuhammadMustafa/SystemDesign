@@ -1,0 +1,23 @@
+#Databases
+
+## Sql Database
+ - SQL Joins
+ - Indexes
+ - Transactions
+ - ACID: Atomicity, Consistency, Isolation and Durability
+
+## NoSql
+ - Flexible Data Models
+ - Scalability
+ - Handling Big Data and Real-Time processing and analytics
+ - Can support Indexing and Consitency Models from Strong to Eventual Consistency
+
+## Blob Storage
+ - Durability
+ - Scalability
+ - Cost
+ - Chuncking
+ - In a typical setup you will have a core database like Postgres or DynamoDB that has pointers (just a url) to the blobs stored in S3.
+
+## Notes: 
+- Database techonlogies (Sql and NoSql) are highly overlapping and used correctly can do the same thing. 
